@@ -1,5 +1,4 @@
-Daniel Beil
-3715 4th Ave S. Minneapolis MN 55409 | 651-503-0893 | dan.d.beil@gmail.com
+#Daniel Beil
 
 ##Skills
 Skilled Web Developer with expertise creating large-data relationships using WordPress

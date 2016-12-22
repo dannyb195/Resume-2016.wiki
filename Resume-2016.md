@@ -27,7 +27,8 @@ Developers.
 
 ###Software Developer | Alley Interactive 04-2014 to 10-2015
 Built complex web site solutions for enterprise level and WordPress VIP clients.
-WordPress Developer | Blue Earth Interactive 08-2013 to 03-2014
+
+###WordPress Developer | Blue Earth Interactive 08-2013 to 03-2014
 Developed large e-commerce sites running on WordPress.
 
 ###Lead WordPress Developer (Contractor) | Blindspot Advisors 05-2011 to 08-2013
